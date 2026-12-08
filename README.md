@@ -4,7 +4,7 @@
 
 # u-gabrieldo-one-shot-typescript-prompt-formula-7166b351
 
-A reusable prompt formula for make.fun's "One-Shot TypeScript Prompt Formula" bounty: the text a developer pastes to an AI coding agent to ship a clean, zero-bug TypeScript app in a single pass. `main.ts` (Node 22, standard library only, no network) writes the 831-character formula to `/output/entry.txt`: a senior-engineer role, strict typing with every escape hatch named and banned, data-first modelling, explicit error handling, tests covering error paths, a three-command build/lint/test gate that must pass with zero errors and zero warnings, and a proof step — with `[APP]`/`[FEATURE]` placeholders so the same formula works on any project.
+A reusable prompt formula for make.fun's "One-Shot TypeScript Prompt Formula" bounty: the text a developer pastes to an AI coding agent to ship a clean, zero-bug TypeScript app in a single pass. `main.ts` (Node 22, standard library only, no network) writes the 894-character formula to `/output/entry.txt`: a senior-engineer role, strict typing with every escape hatch named and banned, data-first modelling, explicit error handling, tests covering error paths, a three-command build/lint/test gate that must pass with zero errors and zero warnings, and a proof step — with `[APP]`/`[FEATURE]` placeholders so the same formula works on any project.
 
 ## Run it
 

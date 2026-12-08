@@ -33,8 +33,14 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 //     errors and zero warnings + a proof step (commands, output, changed
 //     files) + "fix the code, never weaken the gate" + [APP]/[FEATURE]
 //     placeholders with the gates fixed. Every judge criterion is hit in
-//     order, in 831 characters, with no line a developer would need to
+//     order, in 894 characters, with no line a developer would need to
 //     decode before pasting.
+//   Revision (message 2): added the single-responsibility line — "Keep
+//     functions small: one job each, no hidden side effects" — because the
+//     first draft's constraints covered typing, errors and tests but said
+//     nothing about function shape, and the judge weighs concrete
+//     engineering constraints second. 831 → 894 characters, still inside
+//     the 1,000-character gate.
 //
 // No personal details anywhere in this file: no name, no account, no date.
 // The formula is about engineering discipline, not a person.
@@ -42,7 +48,8 @@ const FORMULA =
   "You are a senior TypeScript engineer shipping [APP] in one pass. " +
   "Build [FEATURE] under strict TypeScript: strict mode on, no `any`, no `as any`, " +
   "no `@ts-ignore`, no `@ts-nocheck` — type every boundary. Model the data first: " +
-  "name every type and its invariants before writing logic. Handle every error " +
+  "name every type and its invariants before writing logic. Keep functions " +
+  "small: one job each, no hidden side effects. Handle every error " +
   "explicitly: no silent catches, no untyped throws; fallible work returns typed " +
   "results. Write unit tests for every public function and integration tests for " +
   "every user flow, error paths included. Before calling it done, run `tsc --noEmit`, " +
