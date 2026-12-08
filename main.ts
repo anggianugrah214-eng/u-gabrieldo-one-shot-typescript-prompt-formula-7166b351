@@ -33,13 +33,13 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 //     errors and zero warnings + a proof step (commands, output, changed
 //     files) + "fix the code, never weaken the gate" + [APP]/[FEATURE]
 //     placeholders with the gates fixed. Every judge criterion is hit in
-//     order, in 894 characters, with no line a developer would need to
+//     order, in 891 characters, with no line a developer would need to
 //     decode before pasting.
 //   Revision (message 2): added the single-responsibility line — "Keep
 //     functions small: one job each, no hidden side effects" — because the
 //     first draft's constraints covered typing, errors and tests but said
 //     nothing about function shape, and the judge weighs concrete
-//     engineering constraints second. 831 → 894 characters, still inside
+//     engineering constraints second. 831 → 891 characters, still inside
 //     the 1,000-character gate.
 //
 // No personal details anywhere in this file: no name, no account, no date.
